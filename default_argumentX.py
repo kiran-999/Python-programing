@@ -7,7 +7,7 @@ def main():
     ans=area(10.5)  #->default arguemnt
     print(ans)
 
-    ans=area(10.5,7.5)
+    ans=area(10.5,7.5)  #->positional argument
     print(ans)
 
     
