@@ -4,7 +4,7 @@ def area (Radius,PI=3.14):
     return result    
 
 def main():
-    ans=area(10.5)
+    ans=area(10.5)  #->default arguemnt
     print(ans)
 
     ans=area(10.5,7.5)
