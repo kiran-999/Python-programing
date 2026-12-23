@@ -1,4 +1,5 @@
 def main():
+    
     num = int(input("enter the number"))
     if num ==0:
         count = 1
