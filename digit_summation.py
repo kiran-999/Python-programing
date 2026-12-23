@@ -1,8 +1,8 @@
 def main():
     
     Data=[]
-    size = int(input("enter the number"))
-    print("enter the number")
+    size = int(input("enter the number: "))
+    print("enter the number: ")
 
     for i in range(size):
         no = int(input())
