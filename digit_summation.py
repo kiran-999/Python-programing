@@ -8,7 +8,7 @@ def main():
         no = int(input())
         Data.append(no)
 
-    sum=0.0
+    sum=0
 
     for x in Data:
         sum = sum + x
