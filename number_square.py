@@ -5,4 +5,4 @@ def square():
     
 
 if __name__ == "__main__":
-    main()
+    square()
