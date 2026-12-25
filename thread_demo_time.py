@@ -15,7 +15,6 @@ def sumodd(no):
     print("sum of odd elements:", sum)
 
 def main():
-
     start_time= time.perf_counter()
 
     sumeven(900000000)
