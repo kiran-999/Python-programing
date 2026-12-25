@@ -17,6 +17,23 @@ def filter(task, elements):
 
     return result
 
+def map(task, elements):
+    result=[]
+
+    for i in elements:
+        Ret=task(i)
+        result.append(Ret)
+
+    return result
+
+def reduce(task, elements):
+    Ret =0 
+
+    for i in elements:
+        Ret = task(Ret, i)
+
+    return Ret
+
 
 
 def main():
