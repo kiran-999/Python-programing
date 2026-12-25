@@ -1,5 +1,3 @@
-
-
 def checkeven(no):
     return (no % 2 ==0)
 
@@ -8,6 +6,18 @@ def increment(no):
 
 def addition(a, b):
     return a+b
+
+def filter(task, elements):
+    result=[]
+
+    for i in elements:
+        Ret=task(i)
+        if Ret == True:
+            result.append(i)
+
+    return result
+
+
 
 def main():
     count=int(input("Enter the number of elements:"))
