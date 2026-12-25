@@ -1,8 +1,7 @@
 def main():
-    Edata=int(input("Enter the number of elements:"))
+    count=int(input("Enter the number of elements:"))
     data=[]
-    data=int(input("Enter the number of elements:"))
-    for i in range(Edata):
+    for i in range(count):
         data.append(int(input("Enter the elements:")))
 
     print("Input data:", data)
