@@ -25,7 +25,7 @@ def main():
 
     total = int(sys.argv[1])
 
-    count = len(str(total))
+    #count = len(str(total))
 
     primes = [
         n for n in range(2, total + 1)
