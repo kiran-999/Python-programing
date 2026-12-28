@@ -3,13 +3,13 @@ import sys
 import os
 import datetime
 
-def prime(n):
-    if n % 2 == 0 or n % 3 == 0:
-        return False
-    for i in range(5, int(math.sqrt(n)) + 1, 6):
-        if n % i == 0 or n % (i + 2) == 0:
-            return False
-    return True
+def prime(no):
+    if no < 2:
+        return
+    for i in range (2, no):
+        if no % i == 0:
+            return
+        
 
 def main():
     A=0
