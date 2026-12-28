@@ -1,41 +1,83 @@
-import math
-import sys
-import os
-import datetime
 
-def prime(no):
+import sys
+import time
+from itertools import combinations
+
+
+def is_prime(no):
     if no < 2:
-        return
-    for i in range (2, no):
+        return False
+
+    for i in range(2, int(no ** 0.5) + 1):
         if no % i == 0:
-            return
-        
+            return False
+
+    return True
+
 
 def main():
-    A=0
-    B=0
-    Ans=0 
 
-    Ans= int(input("enter any number:"))
+    start_time = time.perf_counter()
 
+    if len(sys.argv) != 2:
+        print("Usage: python PrimeAdditionAutomation.py <number>")
+        return
 
+    total = int(sys.argv[1])
 
-    if no<2:
-        print("neither prime nor composite")
+    if total <= 0:
+        print("Please enter a positive number.")
+        return
 
-    else:
-        no=0
+    count = len(str(total))
 
-        for i in range(2,no):
-            if no % i == 0:
-                no = 1
+    primes = [
+        n for n in range(2, total + 1)
+        if is_prime(n)
+    ]
+
+    found = False
+
+    for group1 in combinations(primes, count):
+
+        no1 = sum(group1)
+
+        if no1 >= total:
+            continue
+
+        remaining = [
+            n for n in primes if n not in group1
+        ]
+
+        for group2 in combinations(remaining, count):
+
+            no2 = sum(group2)
+
+            if no1 + no2 == total:
+
+                print("\nPrime Group 1:", group1)
+                print("No1 =", no1)
+
+                print("\nPrime Group 2:", group2)
+                print("No2 =", no2)
+
+                print("\nFinal Addition:", no1, "+", no2, "=", total)
+
+                found = True
                 break
 
-        if no == 0:
-            print("prime number")
+        if found:
+            break
 
-        else:
-            print("not a prime number")
+    if not found:
+        print("No valid combination found.")
+
+    end_time = time.perf_counter()
+
+    print("\nExecution time: {:.6f} seconds".format(
+        end_time - start_time
+    ))
+
 
 if __name__ == "__main__":
     main()
