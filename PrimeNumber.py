@@ -1,6 +1,7 @@
 import math
 
-def is_prime(n: int(input())) -> bool:
+def is_prime(n: int) -> bool:
+    n= int(input("Enter a number to check if it is prime: "))
     if n <= 1:
         return False
     if n <= 3:
