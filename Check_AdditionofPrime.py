@@ -1,3 +1,11 @@
+import math
+import sys
+import os
+import datetime
+
+
+
+
 def main():
     no=0
     no= int(input("enter any number:"))
