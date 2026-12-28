@@ -23,7 +23,7 @@ def main():
         print("Usage: python PrimeAdditionAutomation.py <number>")
         return
 
-    total = int(sys.argv[1])
+    #total = int(sys.argv[1])
 
     #count = len(str(total))
 
