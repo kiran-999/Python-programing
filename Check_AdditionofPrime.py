@@ -25,10 +25,6 @@ def main():
 
     total = int(sys.argv[1])
 
-    if total <= 0:
-        print("Please enter a positive number.")
-        return
-
     count = len(str(total))
 
     primes = [
