@@ -1,18 +1,22 @@
+def main():
+    no=0
+    no= int(input("enter any number:"))
+    if no<2:
+        print("neither prime nor composite")
 
-no = int(input("Enter a number: "))
-
-if no < 2:
-    print("Neither prime nor composite")
-
-else:
-    flag = 0
-
-    for i in range(2, no):
-        if no % i == 0:
-            flag = 1
-            break
-
-    if flag == 0:
-        print("Prime number")
     else:
-        print("Non-prime number")
+        no=0
+
+        for i in range(2,no):
+            if no % i == 0:
+                no = 1
+                break
+
+        if no == 0:
+            print("prime number")
+
+        else:
+            print("not a prime number")
+
+if __name__ == "__main__":
+    main()
