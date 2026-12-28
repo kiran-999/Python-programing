@@ -16,5 +16,5 @@ def is_prime(n: int) -> bool:
     return True
 
 # Add these lines at the bottom (not indented) to actually run and see output:
-print(is_prime(25))  # Output: False
-print(is_prime(29))  # Output: True
+#print(is_prime(25))  # Output: False
+#print(is_prime(29))  # Output: True
