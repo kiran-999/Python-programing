@@ -23,9 +23,9 @@ def main():
         print("Usage: python PrimeAdditionAutomation.py <number>")
         return
 
-    #total = int(sys.argv[1])
+    total = int(sys.argv[1])
 
-    #count = len(str(total))
+    count = len(str(total))
 
     primes = [
         n for n in range(2, total + 1)
@@ -76,4 +76,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(
