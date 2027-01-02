@@ -1,7 +1,7 @@
 def sum(A):
     iSum=0
     for i in range(1,A+1):
-        iSum = iSum + 1
+        iSum = iSum + i
     return iSum
 
 def main():
